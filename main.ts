@@ -7,7 +7,7 @@
 // therefore only buys into a strong upward push and then lets a wide
 // trailing stop do the selling, instead of trying to scalp reversals.
 //
-// Two ways in, one position out:
+// One way in, one position out:
 //   * Main push: the close sits at least 50 bps above the close 30 bars
 //     ago. The bot adds $100 a bar, up to eight adds, while the push
 //     holds. It leaves on an 80 bps pullback from the best close seen
